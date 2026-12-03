@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product catalog</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body data-page="catalog">
+  <header>
+    <nav aria-label="Main navigation">
+      <a class="brand" href="/">Rablo Products</a>
+      <div class="nav-links">
+        <a href="/login.html" data-guest>Log in</a>
+        <a href="/signup.html" data-guest>Sign up</a>
+        <button id="logout" type="button" hidden>Log out</button>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <h1>Product catalog</h1>
+    <p id="status" role="status" aria-live="polite"></p>
+    <p id="guest-note"><a href="/login.html">Log in</a> to add, edit or delete products.</p>
+    <section aria-labelledby="products-title">
+      <h2 id="products-title">Browse products</h2>
+      <form id="filters" class="filters">
+        <label>Show
+          <select name="kind">
+            <option value="all">All products</option>
+            <option value="featured">Featured products</option>
+            <option value="price">Price below</option>
+            <option value="rating">Rating above</option>
+          </select>
+        </label>
+        <label id="threshold-label" hidden>Threshold
+          <input name="threshold" type="number" min="0" step="any" disabled>
+        </label>
+        <button type="submit">Apply filter</button>
+      </form>
+      <p id="list-status" role="status" aria-live="polite"></p>
+      <ul id="products" class="products"></ul>
+    </section>
+    <section id="editor" aria-labelledby="editor-title" hidden>
+      <h2 id="editor-title">Add a product</h2>
+      <form id="product-form">
+        <div class="fields">
+          <label>Product ID <input name="productId" required></label>
+          <label>Name <input name="name" required></label>
+          <label>Company <input name="company" required></label>
+          <label>Price <input name="price" type="number" min="0" step="any" required></label>
+          <label>Rating (optional) <input name="rating" type="number" min="0" max="5" step="any"></label>
+          <label>Created at (UTC) <input name="createdAt" type="datetime-local" step="0.001" required></label>
+        </div>
+        <label class="checkbox"><input name="featured" type="checkbox"> Featured product</label>
+        <p id="product-status" role="status" aria-live="polite"></p>
+        <div class="actions">
+          <button id="save-product" type="submit">Add product</button>
+          <button id="cancel-edit" type="button" class="secondary" hidden>Cancel edit</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,59 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  background: #f5f6f2;
+  color: #202821;
+  accent-color: #245b43;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+header { background: #e7eee5; border-bottom: 1px solid #cbd8cd; }
+nav, main { width: min(100% - 2rem, 62rem); margin-inline: auto; }
+nav, .nav-links, .actions, .filters {
+  display: flex;
+  gap: 0.75rem;
+  align-items: end;
+  flex-wrap: wrap;
+}
+nav { min-height: 4rem; align-items: center; justify-content: space-between; }
+main { padding-block: 2rem 4rem; }
+h1 { margin-top: 0; font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -0.04em; }
+h2 { margin-top: 0; }
+a { color: #245b43; text-underline-offset: 0.2em; }
+.brand { color: #202821; font-weight: 750; text-decoration: none; }
+section, .auth form {
+  background: #fff;
+  border: 1px solid #d5ded5;
+  border-radius: 0.8rem;
+  padding: clamp(1rem, 3vw, 1.7rem);
+  margin-block: 1.4rem;
+}
+label { display: grid; gap: 0.3rem; font-weight: 600; }
+input, select, button {
+  font: inherit;
+  border-radius: 0.4rem;
+  min-height: 2.55rem;
+  padding: 0.45rem 0.7rem;
+}
+input, select { border: 1px solid #87978a; background: #fff; color: inherit; min-width: 0; }
+button { border: 1px solid #245b43; background: #245b43; color: #fff; cursor: pointer; }
+button:hover { background: #194431; }
+button:disabled { opacity: 0.6; cursor: wait; }
+.secondary, .nav-links button { color: #245b43; background: #fff; }
+.secondary:hover, .nav-links button:hover { background: #e7eee5; }
+:focus-visible { outline: 3px solid #aa531f; outline-offset: 2px; }
+.fields, .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem; }
+.products { padding: 0; list-style: none; }
+.products li { border: 1px solid #d5ded5; padding: 1rem; border-radius: 0.6rem; overflow-wrap: anywhere; }
+.products h3 { margin: 0 0 0.45rem; }
+.products p { margin: 0.4rem 0; }
+.products .actions { margin-top: 0.8rem; }
+.checkbox { display: flex; align-items: center; gap: 0.5rem; margin-top: 1rem; }
+.checkbox input { min-height: auto; }
+.auth { max-width: 28rem; }
+.auth form { display: grid; gap: 0.9rem; }
+.auth button { justify-self: start; }
+[role="status"]:empty { margin: 0; }
+[data-error="true"] { color: #942d26; }
