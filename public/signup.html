@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create an account | Rablo Products</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body data-page="signup">
+  <header>
+    <nav aria-label="Main navigation"><a class="brand" href="/">Rablo Products</a></nav>
+  </header>
+  <main class="auth">
+    <h1>Create an account</h1>
+    <form id="auth-form">
+      <label>Email <input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+      <label>Password
+        <input name="password" type="password" autocomplete="new-password" minlength="8" maxlength="128" aria-describedby="password-hint" required>
+      </label>
+      <small id="password-hint">Use 8 to 128 characters.</small>
+      <button type="submit">Create an account</button>
+    </form>
+    <p id="status" role="status" aria-live="polite"></p>
+    <p>Already have an account? <a href="/login.html">Log in</a>.</p>
+  </main>
+</body>
+</html>
