@@ -58,4 +58,9 @@ The included `render.yaml` serves both the frontend and the API through one Rend
 
 The free web service can sleep after inactivity, so its first request may take longer. Verify the frontend at the deployed root and the API at `/api/products`. Run through signup, login, product validation, filters, and protected edits on the deployed service before sharing the URLs.
 
-Hosted URLs are pending deployment.
+## Live deployment
+
+- App: [https://rablo-products.onrender.com](https://rablo-products.onrender.com)
+- Products API: [https://rablo-products.onrender.com/api/products](https://rablo-products.onrender.com/api/products)
+
+The products API currently returns an empty list until a signed-in user adds catalog entries. The free Render service may take longer to respond after it has been idle.
